@@ -1,0 +1,14 @@
+[2026-07-03 11:37:23] [info]  [26944] Apache Commons Daemon procrun (1.6.1.0 64-bit) started.
+[2026-07-03 11:37:23] [info]  [26944] redirectStdStreams() stdout and stderr reassigned
+[2026-07-03 11:37:23] [info]  [26944] Running Service 'Tomcat10'...
+[2026-07-03 11:37:23] [info]  [23168] Starting service...
+[2026-07-03 11:37:23] [error] [23168] Invalid RuntimeLib specified 'C:\Users\sergi\.jdks\temurin-21.0.11\bin\server\jvm.dll'
+[2026-07-03 11:37:23] [error] [23168] Acceso denegado.
+[2026-07-03 11:37:23] [error] [23168] Failed to load JVM DLL 'C:\Users\sergi\.jdks\temurin-21.0.11\bin\server\jvm.dll', home '(null)'.
+[2026-07-03 11:37:23] [error] [23168] Acceso denegado.
+[2026-07-03 11:37:23] [error] [23168] Failed creating Java 'C:\Users\sergi\.jdks\temurin-21.0.11\bin\server\jvm.dll'.
+[2026-07-03 11:37:23] [error] [23168] Acceso denegado.
+[2026-07-03 11:37:23] [error] [23168] ServiceStart returned 1.
+[2026-07-03 11:37:23] [error] [23168] Acceso denegado.
+[2026-07-03 11:37:23] [info]  [26944] Run service finished.
+[2026-07-03 11:37:23] [info]  [26944] Apache Commons Daemon procrun finished.
