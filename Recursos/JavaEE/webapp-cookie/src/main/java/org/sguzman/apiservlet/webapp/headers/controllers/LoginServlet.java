@@ -35,8 +35,9 @@ public class LoginServlet extends HttpServlet {
                 out.println("<title>Hola "+ cookieOptional.get() +"</title>");
                 out.println("</head>");
                 out.println("<body>");
-                out.println("<h1>Hola "+ cookieOptional.get() +" ya has inciciado sesión anteriormente!</h1>");
+                out.println("<h1>Hola "+ cookieOptional.get() +" has inciciado sesión con éxito!</h1>");
                 out.println("<p><a href='"+ req.getContextPath() +"/index.html'>Volver</a></p>");
+                out.println("<p><a href='"+ req.getContextPath() +"/logout.html'>Cerrar sesión</a></p>");
                 out.println("</body>");
                 out.println("</html>");
             }
@@ -55,23 +56,8 @@ public class LoginServlet extends HttpServlet {
             Cookie usernameCookie = new Cookie("username", username);
             resp.addCookie(usernameCookie);
 
-            resp.setContentType("text/html");
+            resp.sendRedirect(req.getContextPath()+ "/login.html");
 
-            try (PrintWriter out = resp.getWriter()) {
-                out.println("<!DOCTYPE html>");
-                out.println("<html>");
-                out.println("<head>");
-                out.println("<meta charset=\"UTF-8\">");
-                out.println("<title>Login Correcto</title>");
-                out.println("</head>");
-                out.println("<body>");
-                out.println("<h1>Login Correcto</h1>");
-                out.println("<h3>Hola "+ username + " has iniciado sesión con éxito</h3>");
-                out.println("<p><a href='"+ req.getContextPath()+"/index.html'>Volver</a></p>");
-                out.println("</body>");
-                out.println("</html>");
-            }
-            
         } else {
             resp.sendError(HttpServletResponse.SC_UNAUTHORIZED, "Credenciales incorrectas");
             
