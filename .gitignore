@@ -1,0 +1,8 @@
+Recursos/JavaEE/Tomcat 10.1/
+Tomcat 10.1/logs/
+Tomcat 10.1/work/
+Tomcat 10.1/webapps/
+**/.idea/
+**/target/
+**/out/
+*.log
