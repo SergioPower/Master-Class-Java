@@ -1,0 +1,220 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="8904e9f8-b9a9-4ba9-b12a-02380065e093" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/../Tomcat 10.1/webapps/webapp-1/META-INF/maven/org.sguzman.webapp.servlet/webapp-1/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../Tomcat 10.1/webapps/webapp-1/META-INF/maven/org.sguzman.webapp.servlet/webapp-1/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Tomcat 10.1/webapps/webapp-form-tarea2/META-INF/maven/org.sguzman.webapp.servlet/webapp-form-tarea2/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../Tomcat 10.1/webapps/webapp-form-tarea2/META-INF/maven/org.sguzman.webapp.servlet/webapp-form-tarea2/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Tomcat 10.1/webapps/webapp-form/META-INF/maven/org.sguzman.webapp.servlet/webapp-form/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../Tomcat 10.1/webapps/webapp-form/META-INF/maven/org.sguzman.webapp.servlet/webapp-form/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Tomcat 10.1/webapps/webapp-headers/META-INF/maven/org.sguzman.apiservlet.webapp.headers/webapp-headers/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../Tomcat 10.1/webapps/webapp-headers/META-INF/maven/org.sguzman.apiservlet.webapp.headers/webapp-headers/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Tomcat 10.1/webapps/webapp-tarea1/META-INF/maven/org.sguzman.webapp.servlet/webapp-tarea1/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../Tomcat 10.1/webapps/webapp-tarea1/META-INF/maven/org.sguzman.webapp.servlet/webapp-tarea1/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Tomcat 10.1/webapps/webapp/META-INF/maven/org.sguzman.webapp.servlet/webapp/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../Tomcat 10.1/webapps/webapp/META-INF/maven/org.sguzman.webapp.servlet/webapp/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Tomcat 10.1/webapps/webpapp-headers/META-INF/maven/org.sguzman.apiservlet.webapp.headers/webpapp-headers/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../Tomcat 10.1/webapps/webpapp-headers/META-INF/maven/org.sguzman.apiservlet.webapp.headers/webpapp-headers/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/encodings.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/sguzman/apiservlet/webapp/headers/controllers/LoginServlet.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/sguzman/apiservlet/webapp/headers/controllers/LoginServlet.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/index.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/webapp/login.html" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/webapp/login.jsp" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$/../../.." value="main" />
+      </map>
+    </option>
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/../../.." />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.4769084812880568E-131" />
+      <entry key="MS500" value="6.833873246320669E-27" />
+      <entry key="S2" value="3.468681999923892E-7" />
+      <entry key="S5" value="0.003705125238109532" />
+      <entry key="S10" value="0.08505819094816386" />
+      <entry key="S30" value="0.7154600709457627" />
+      <entry key="S60" value="1.343230522229687" />
+      <entry key="M2" value="2.39761524150096" />
+      <entry key="M5" value="6.6059062745612405" />
+      <entry key="M10" value="16.122351158548007" />
+      <entry key="M15" value="26.0300372713783" />
+      <entry key="M30" value="47.779412792023706" />
+      <entry key="H1" value="69.09196567331112" />
+      <entry key="H2" value="87.20951834663587" />
+      <entry key="H4" value="101.53759104650793" />
+      <entry key="D1" value="119.40743592167254" />
+      <entry key="W1" value="123.31781889780679" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.000009092954092" />
+      <entry key="S5" value="1.0125033984837082" />
+      <entry key="S10" value="1.1663903356147889" />
+      <entry key="S30" value="2.163053414313761" />
+      <entry key="S60" value="3.2817019929833284" />
+      <entry key="M2" value="5.084237439013326" />
+      <entry key="M5" value="11.467970763647177" />
+      <entry key="M10" value="19.10147720425621" />
+      <entry key="M15" value="23.4056252790909" />
+      <entry key="M30" value="29.179797889879456" />
+      <entry key="H1" value="32.94183224100327" />
+      <entry key="H2" value="35.60662641305987" />
+      <entry key="H4" value="37.669472168592584" />
+      <entry key="D1" value="40.30799139576694" />
+      <entry key="W1" value="40.89686670489274" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="3.911474011668074E-4" />
+      <entry key="MS500" value="0.20819394272013722" />
+      <entry key="S2" value="0.6754904475244863" />
+      <entry key="S5" value="0.8667601073130171" />
+      <entry key="S10" value="1.1457980828796874" />
+      <entry key="S30" value="2.779406312646875" />
+      <entry key="S60" value="4.537074987365269" />
+      <entry key="M2" value="7.3935421117763855" />
+      <entry key="M5" value="17.960931552494344" />
+      <entry key="M10" value="35.12045569109518" />
+      <entry key="M15" value="49.34871772300586" />
+      <entry key="M30" value="76.90328256153678" />
+      <entry key="H1" value="102.00173339466456" />
+      <entry key="H2" value="122.79880364373048" />
+      <entry key="H4" value="139.19796377850884" />
+      <entry key="D1" value="159.71383149510962" />
+      <entry key="W1" value="164.21445527957079" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 6,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3H3cIKLS5OiTPPoMqffcjeynorY" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Maven.tomcat.executor": "Run",
+    "Maven.webapp-cookie [clean].executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "JavaEE-Cookies",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/Users/sergi/Dev/Master-Class-Java/Recursos/JavaEE/webapp-cookie",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "project.structure.last.edited": "Project",
+    "project.structure.proportion": "0.15",
+    "project.structure.side.proportion": "0.0",
+    "settings.editor.selected.configurable": "editing.templates"
+  }
+}]]></component>
+  <component name="RunManager">
+    <configuration name="tomcat" type="MavenRunConfiguration" factoryName="Maven">
+      <MavenSettings>
+        <option name="myGeneralSettings" />
+        <option name="myRunnerSettings">
+          <MavenRunnerSettings>
+            <option name="delegateBuildToMaven" value="false" />
+            <option name="environmentProperties">
+              <map />
+            </option>
+            <option name="jreName" value="ms-21" />
+            <option name="mavenProperties">
+              <map />
+            </option>
+            <option name="passParentEnv" value="true" />
+            <option name="skipTests" value="false" />
+            <option name="vmOptions" value="" />
+          </MavenRunnerSettings>
+        </option>
+        <option name="myRunnerParameters">
+          <MavenRunnerParameters>
+            <option name="cmdOptions" />
+            <option name="profiles">
+              <set />
+            </option>
+            <option name="goals">
+              <list>
+                <option value="tomcat7:redeploy" />
+              </list>
+            </option>
+            <option name="multimoduleDir" />
+            <option name="pomFileName" />
+            <option name="profilesMap">
+              <map />
+            </option>
+            <option name="projectsCmdOptionValues">
+              <list />
+            </option>
+            <option name="resolveToWorkspace" value="false" />
+            <option name="workingDirPath" value="$PROJECT_DIR$" />
+          </MavenRunnerParameters>
+        </option>
+      </MavenSettings>
+      <method v="2" />
+    </configuration>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-63390994e64e-intellij.indexing.shared.core-IU-262.8665.337" />
+        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-IU-262.8665.337" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="8904e9f8-b9a9-4ba9-b12a-02380065e093" name="Changes" comment="" />
+      <created>1785100113137</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1785100113137</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State>
+              <option name="COLUMN_ID_WIDTH">
+                <map>
+                  <entry key="Table.Default.Author.ColumnIdWidth" value="99" />
+                  <entry key="Table.Default.Date.ColumnIdWidth" value="99" />
+                  <entry key="Table.GitHub.CommitStatus.ColumnIdWidth" value="50" />
+                </map>
+              </option>
+            </State>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="XSLT-Support.FileAssociations.UIState">
+    <expand />
+    <select />
+  </component>
+</project>
