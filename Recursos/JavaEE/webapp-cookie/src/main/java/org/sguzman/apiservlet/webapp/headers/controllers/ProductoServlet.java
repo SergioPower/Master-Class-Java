@@ -6,12 +6,15 @@ import jakarta.servlet.http.HttpServlet;
 import jakarta.servlet.http.HttpServletRequest;
 import jakarta.servlet.http.HttpServletResponse;
 import org.sguzman.apiservlet.webapp.headers.models.Producto;
+import org.sguzman.apiservlet.webapp.headers.services.LoginService;
+import org.sguzman.apiservlet.webapp.headers.services.LoginServiceImpl;
 import org.sguzman.apiservlet.webapp.headers.services.ProductoService;
 import org.sguzman.apiservlet.webapp.headers.services.ProductoServiceImpl;
 
 import java.io.IOException;
 import java.io.PrintWriter;
 import java.util.List;
+import java.util.Optional;
 
 @WebServlet({"/productos", "/productos.html"})
 public class ProductoServlet extends HttpServlet {
@@ -19,12 +22,12 @@ public class ProductoServlet extends HttpServlet {
     protected void doGet(HttpServletRequest req, HttpServletResponse resp) throws ServletException, IOException {
 
         ProductoService service = new ProductoServiceImpl();
-
         List<Producto> productos = service.listar();
 
+        LoginService auth = new LoginServiceImpl();
+        Optional<String> cookieOptional = auth.getUsername(req);
+
         resp.setContentType("text/html");
-
-
         try (PrintWriter out = resp.getWriter()) {
 
 
@@ -36,13 +39,17 @@ public class ProductoServlet extends HttpServlet {
             out.println("</head>");
             out.println("<body>");
             out.println("<h1>Listado de Productos</h1>");
-
+            if (cookieOptional.isPresent()) {
+                out.println("<div style='color: blue;'>Hola " +cookieOptional.get() + " Bienvenido!</div>");
+            }
             out.println("<table>");
             out.println("<tr>");
             out.println("<th>id</th>");
             out.println("<th>nombre</th>");
             out.println("<th>tipo</th>");
-            out.println("<th>precio</th>");
+            if (cookieOptional.isPresent()) {
+                out.println("<th>precio</th>");
+            }
             out.println("</tr>");
 
             productos.forEach(p -> {
@@ -50,7 +57,10 @@ public class ProductoServlet extends HttpServlet {
                 out.println("<td>" + p.getId() + "</td>");
                 out.println("<td>" + p.getNombre() + "</td>");
                 out.println("<td>" + p.getTipo() + "</td>");
-                out.println("<td>" + p.getPrecio() + "</td>");
+                if (cookieOptional.isPresent()) {
+
+                    out.println("<td>" + p.getPrecio() + "</td>");
+                }
                 out.println("</tr>");
             });
             out.println("</table>");
