@@ -13,14 +13,9 @@ public class ProductoServiceImpl implements ProductoService {
     }
 
     @Override
-    public Optional<Producto> buscarPorNombre(String nombre) {
-        if (nombre == null || nombre.isBlank()) {
-            return Optional.empty();
-        } else {
-            return listar()
-                .stream()
-                .filter(p -> p.getNombre().contains(nombre))
-                .findFirst();
-        }
+    public Optional<Producto> porId(Long id) {
+        return Optional.empty();
     }
+
+
 }
