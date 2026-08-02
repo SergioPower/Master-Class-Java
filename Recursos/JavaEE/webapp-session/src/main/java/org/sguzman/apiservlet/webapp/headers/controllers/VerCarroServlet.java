@@ -1,5 +1,6 @@
 package org.sguzman.apiservlet.webapp.headers.controllers;
 
+
 import jakarta.servlet.ServletException;
 import jakarta.servlet.annotation.WebServlet;
 import jakarta.servlet.http.HttpServlet;
@@ -15,4 +16,5 @@ public class VerCarroServlet extends HttpServlet {
         getServletContext().getRequestDispatcher("/carro.jsp").forward(req, resp);
     }
 }
+
 
