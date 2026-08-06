@@ -6,14 +6,12 @@ import jakarta.servlet.http.HttpServlet;
 import jakarta.servlet.http.HttpServletRequest;
 import jakarta.servlet.http.HttpServletResponse;
 import org.sguzman.apiservlet.webapp.headers.models.Producto;
-import org.sguzman.apiservlet.webapp.headers.services.LoginService;
-import org.sguzman.apiservlet.webapp.headers.services.LoginServiceSessionImpl;
-import org.sguzman.apiservlet.webapp.headers.services.ProductoService;
-import org.sguzman.apiservlet.webapp.headers.services.ProductoServiceImpl;
+import org.sguzman.apiservlet.webapp.headers.services.*;
 
 
 import java.io.IOException;
 import java.io.PrintWriter;
+import java.sql.Connection;
 import java.util.List;
 import java.util.Optional;
 
@@ -21,7 +19,8 @@ import java.util.Optional;
 public class ProductoServlet extends HttpServlet {
     @Override
     protected void doGet(HttpServletRequest req, HttpServletResponse resp) throws ServletException, IOException {
-        ProductoService service = new ProductoServiceImpl();
+        Connection conn = (Connection) req.getAttribute("conn");
+        ProductoService service = new ProductoServiceJdbcImpl(conn);
         List<Producto> productos = service.listar();
 
         LoginService auth = new LoginServiceSessionImpl();
