@@ -1,5 +1,6 @@
 package org.sguzman.apiservlet.webapp.headers.models;
 
+import java.time.LocalDate;
 import java.time.LocalDateTime;
 
 public class Producto {
@@ -8,7 +9,7 @@ public class Producto {
     private Categoria categoria;
     private int precio;
     private String sku;
-    private LocalDateTime fechaRegistro;
+    private LocalDate fechaRegistro;
 
     public Producto() {
     }
@@ -62,11 +63,11 @@ public class Producto {
         this.sku = sku;
     }
 
-    public LocalDateTime getFechaRegistro() {
+    public LocalDate getFechaRegistro() {
         return fechaRegistro;
     }
 
-    public void setFechaRegistro(LocalDateTime fechaRegistro) {
+    public void setFechaRegistro(LocalDate fechaRegistro) {
         this.fechaRegistro = fechaRegistro;
     }
 }
