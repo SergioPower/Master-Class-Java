@@ -18,6 +18,7 @@ import java.time.LocalDate;
 import java.time.format.DateTimeFormatter;
 import java.util.HashMap;
 import java.util.Map;
+import java.util.Optional;
 
 @WebServlet("/productos/form")
 public class ProductoFormServlet extends HttpServlet {
@@ -26,6 +27,21 @@ public class ProductoFormServlet extends HttpServlet {
         Connection conn = (Connection) req.getAttribute("conn");
         ProductoService service = new ProductoServiceJdbcImpl(conn);
         req.setAttribute("categorias", service.listarCategoria());
+        Long id;
+        try {
+            id = Long.valueOf(req.getParameter("id"));
+        } catch (NumberFormatException e) {
+            id = 0L;
+        }
+        Producto producto = new Producto();
+        producto.setCategoria(new Categoria());
+        if (id > 0){
+            Optional<Producto> o = service.porId(id);
+            if (o.isPresent()){
+                producto = o.get();
+            }
+        }
+        req.setAttribute("producto", producto);
         getServletContext().getRequestDispatcher("/form.jsp").forward(req, resp);
     }
 
@@ -56,7 +72,7 @@ public class ProductoFormServlet extends HttpServlet {
         }
         if (sku == null || sku.isBlank()) {
             errores.put("sku", "El sku es requerido!");
-        } else if (sku.length() > 10){
+        } else if (sku.length() > 10) {
             errores.put("sku", "El sku debe tener max 10 caracteres!");
         }
         if (fechaStr == null || fechaStr.isBlank()) {
