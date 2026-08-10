@@ -70,4 +70,17 @@ public class Producto {
     public void setFechaRegistro(LocalDate fechaRegistro) {
         this.fechaRegistro = fechaRegistro;
     }
+
+    @Override
+    public String toString() {
+        return "Producto{" +
+                "id=" + id +
+                ", nombre='" + nombre + '\'' +
+                ", precio=" + precio + '\'' +
+                ", sku='" + sku + '\'' +
+                ", fecha_registro='" + fechaRegistro + '\'' +
+                ", categoria=" + categoria.getId() + '\'' +
+                '}';
+
+    }
 }

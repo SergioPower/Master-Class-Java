@@ -53,11 +53,13 @@ public class ProductoRepositoryJdbcImpl implements Repository<Producto> {
 
     @Override
     public void guardar(Producto producto) throws SQLException {
+        System.out.println("producto = " + producto);
         String sql;
         if (producto.getId() != null && producto.getId() > 0){
             sql = "update productos set nombre =?, precio=?, sku=?, categoria_id=? where id=?";
+
         } else {
-            sql = "insert into productos(nombre, precio, sku, categoria_id, fecha_registro) values(?,?,?,?)";
+            sql = "insert into productos(nombre, precio, sku, categoria_id, fecha_registro) values(?,?,?,?,?)";
         }
         try (PreparedStatement stmt = conn.prepareStatement(sql)) {
             stmt.setString(1, producto.getNombre());

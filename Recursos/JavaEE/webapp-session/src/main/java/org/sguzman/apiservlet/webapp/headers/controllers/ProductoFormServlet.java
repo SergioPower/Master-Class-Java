@@ -67,7 +67,6 @@ public class ProductoFormServlet extends HttpServlet {
         } catch (NumberFormatException e) {
             categoriaId = 0L;
         }
-        System.out.println("sku = " + sku);
 
         Map<String, String> errores = new HashMap<>();
         if (nombre == null || nombre.isBlank()) {
