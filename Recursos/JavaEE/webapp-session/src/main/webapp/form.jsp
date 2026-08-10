@@ -52,9 +52,9 @@
         <%}%>
     </div>
     <div>
-        <label for="sky">Sku</label>
+        <label for="sku">Sku</label>
         <div>
-            <input type="text" name="sky" id="sku" value="<%=producto.getSku() != null ? producto.getSku() : ""%>">
+            <input type="text" name="sku" id="sku" value="<%=producto.getSku() != null ? producto.getSku() : ""%>">
         </div>
         <%if (errores != null && errores.containsKey("sku")){%>
         <div style="color: red"><%=errores.get("sku")%></div>
@@ -86,9 +86,9 @@
     </div>
 
     <div>
-        <input type="submit" value="Crear">
+        <input type="submit" value="<%=(producto.getId() != null && producto.getId() > 0) ? "Editar" : "Crear"%>">
     </div>
-
+    <input type="hidden" name="id" value="<%=producto.getId()%>">
 </form>
 </body>
 </html>

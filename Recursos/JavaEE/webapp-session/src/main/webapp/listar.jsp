@@ -19,10 +19,10 @@
 </head>
 <body>
 
-<% if (username.isPresent()) {%>
+<% if(username.isPresent()) { %>
     <div>Hola <%=username.get()%>, bienveido!</div>
     <p><a href="<%=request.getContextPath()%>/productos/form">Crear [+]</a></p>
-<%}%>
+<% } %>
 <table>
     <tr>
         <th>id</th>
