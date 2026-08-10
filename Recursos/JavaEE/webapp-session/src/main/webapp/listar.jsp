@@ -3,7 +3,7 @@
     List<Producto> productos = (List<Producto>) request.getAttribute("productos");
     Optional<String> username = (Optional<String>) request.getAttribute("username");
     String mensajeRequest = (String) request.getAttribute("mensaje");
-    String mensajeApp = (String) getServletContext().getAttribute("mensaje");
+    String mensajeApp = (String) request.getServletContext().getAttribute("mensaje");
 %>
 <%--
   Created by IntelliJ IDEA.
@@ -18,18 +18,21 @@
     <title>Listado de productos</title>
 </head>
 <body>
-
-<% if (username.isPresent()) {%>
-<div>Hola <%=username.get()%>, bienveido!</div>
-<%}%>
+<h1>Listado de productos</h1>
+<% if(username.isPresent()) { %>
+    <div>Hola <%=username.get()%>, bienveido!</div>
+    <p><a href="<%=request.getContextPath()%>/productos/form">Crear [+]</a></p>
+<% } %>
 <table>
     <tr>
         <th>id</th>
         <th>nombre</th>
         <th>tipo</th>
         <% if (username.isPresent()) {%>
-        <th>precio</th>
-        <th>agregar</th>
+            <th>precio</th>
+            <th>agregar</th>}
+            <th>editar</th>
+            <th>eliminar</th>
         <%}%>
     </tr>
     <%for (Producto p : productos) {%>
@@ -41,9 +44,11 @@
         <td><%=p.getCategoria().getNombre()%>
         </td>
         <% if (username.isPresent()) {%>
-        <td><%=p.getPrecio()%>
-        </td>
-        <td><a href="<%=request.getContextPath()%>/carro/agregar?id=<%=p.getId()%>">Agregar al carro</a></td>
+            <td><%=p.getPrecio()%></td>
+            <td><a href="<%=request.getContextPath()%>/carro/agregar?id=<%=p.getId()%>">Agregar al carro</a></td>
+            <td><a href="<%=request.getContextPath()%>/productos/form?id=<%=p.getId()%>">Editar</a></td>
+            <td><a onclick="return confirm('¿Estas seguro que desea eliminar?');"
+                    href="<%=request.getContextPath()%>/productos/eliminar?id=<%=p.getId()%>">Eliminar</a></td>
         <%}%>
     </tr>
     <%}%>
