@@ -1,5 +1,6 @@
 <%@ page import="org.sguzman.apiservlet.webapp.headers.models.*" %>
 <%@ page import="java.util.List" %>
+<%@ page import="java.util.Map" %>
 
 <%--
   Created by IntelliJ IDEA.
@@ -13,6 +14,7 @@
 <%
 
     List<Categoria> categorias = (List<Categoria>) request.getAttribute("categorias");
+    Map<String, String> errores = (Map<String, String>) request.getAttribute("errores");
 
 %>
 
@@ -31,24 +33,37 @@
         <div>
             <input type="text" name="nombre" id="nombre">
         </div>
+        <%if (errores != null && errores.containsKey("nombre")){%>
+        <div style="color: red"><%=errores.get("nombre")%></div>
+        <%}%>
     </div>
+
     <div>
         <label for="precio">Precio</label>
         <div>
             <input type="number" name="precio" id="precio">
         </div>
+        <%if (errores != null && errores.containsKey("precio")){%>
+        <div style="color: red"><%=errores.get("precio")%></div>
+        <%}%>
     </div>
     <div>
         <label for="sky">Sku</label>
         <div>
             <input type="text" name="sky" id="sku">
         </div>
+        <%if (errores != null && errores.containsKey("sku")){%>
+        <div style="color: red"><%=errores.get("sku")%></div>
+        <%}%>
     </div>
     <div>
         <label for="fecha_registro">Fecha Registro</label>
         <div>
             <input type="date" name="fecha_registro" id="fecha_registro">
         </div>
+        <%if (errores != null && errores.containsKey("fecha_registro")){%>
+        <div style="color: red"><%=errores.get("fecha_registro")%></div>
+        <%}%>
     </div>
     <div>
         <label for="categoria">Categoria</label>
@@ -61,6 +76,9 @@
                 <%}%>
             </select>
         </div>
+        <%if (errores != null && errores.containsKey("categoria")){%>
+        <div style="color: red"><%=errores.get("categoria")%></div>
+        <%}%>
     </div>
 
     <div>
